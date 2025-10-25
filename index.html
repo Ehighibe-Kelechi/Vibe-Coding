@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Product Gallery — 3 Cards</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <h1 class="logo">Shoply</h1>
+
+        <div class="controls">
+          <label class="theme-toggle" title="Toggle light / dark">
+            <input
+              id="theme-toggle-input"
+              type="checkbox"
+              aria-label="Toggle theme"
+            />
+            <span class="toggle-track" aria-hidden="true">
+              <span class="toggle-thumb" aria-hidden="true"></span>
+            </span>
+            <span id="theme-label" class="theme-label" aria-hidden="true"
+              >Light</span
+            >
+          </label>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="intro">
+        <h2>Featured products</h2>
+        <p class="lead">
+          Handpicked selection — hover for details. Toggle theme in the
+          top-right.
+        </p>
+      </section>
+
+      <section class="gallery" id="gallery" aria-label="Product gallery">
+        <!-- Card 1 -->
+        <article
+          class="card"
+          tabindex="0"
+          aria-labelledby="p1-title"
+          aria-describedby="p1-desc"
+        >
+          <div class="card-media">
+            <img
+              src="https://via.placeholder.com/500x350?text=Product+1"
+              alt="Product 1 image"
+            />
+          </div>
+          <div class="card-body">
+            <h3 id="p1-title" class="card-title">Apex Headphones</h3>
+            <p id="p1-desc" class="card-desc">
+              Comfort-fit wireless headphones with deep bass and 30h battery
+              life.
+            </p>
+            <div class="card-meta">
+              <span class="price">₦32,000</span>
+              <button class="btn btn-primary">Buy</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article
+          class="card"
+          tabindex="0"
+          aria-labelledby="p2-title"
+          aria-describedby="p2-desc"
+        >
+          <div class="card-media">
+            <img
+              src="https://via.placeholder.com/500x350?text=Product+2"
+              alt="Product 2 image"
+            />
+          </div>
+          <div class="card-body">
+            <h3 id="p2-title" class="card-title">Nimbus Backpack</h3>
+            <p id="p2-desc" class="card-desc">
+              Water-resistant daypack with laptop sleeve and quick-access
+              pockets.
+            </p>
+            <div class="card-meta">
+              <span class="price">₦18,500</span>
+              <button class="btn btn-primary">Buy</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article
+          class="card"
+          tabindex="0"
+          aria-labelledby="p3-title"
+          aria-describedby="p3-desc"
+        >
+          <div class="card-media">
+            <img
+              src="https://via.placeholder.com/500x350?text=Product+3"
+              alt="Product 3 image"
+            />
+          </div>
+          <div class="card-body">
+            <h3 id="p3-title" class="card-title">Solar Lamp</h3>
+            <p id="p3-desc" class="card-desc">
+              Portable solar lamp — bright, durable, and energy efficient for
+              nights outdoors.
+            </p>
+            <div class="card-meta">
+              <span class="price">₦7,250</span>
+              <button class="btn btn-primary">Buy</button>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>&copy; <span id="year"></span> Shoply — Demo gallery</small>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
